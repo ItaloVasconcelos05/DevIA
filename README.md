@@ -1,50 +1,33 @@
-# Welcome to your Expo app 👋
+# 🚀 App Painel Elevador - Atualizações Dinâmicas (DevIa)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este projeto foi desenvolvido como solução para o desafio de criação de interfaces móveis responsivas com necessidade de atualizações rápidas, simulando um painel de elevador corporativo.
 
-## Get started
+O objetivo principal é demonstrar a capacidade de gerenciar estados locais e aplicar correções de código em tempo real, sem a necessidade de gerar novas builds completas (rebuilds) ou depender de aprovação em lojas de aplicativos.
 
-1. Install dependencies
+## 🛠️ Tecnologias e Conceitos Utilizados
 
-   ```bash
-   npm install
-   ```
+* **React Native & Expo:** Base do desenvolvimento ágil para a interface mobile.
+* **Gestão de Estado (`useState`):** Controle dinâmico do tema (Modo Claro / Modo Escuro) através de um componente `<Switch>`.
+* **Navegação de Conteúdo (`ScrollView`):** Implementação de rolagem fluida para a lista de notícias e comunicados do elevador.
+* **EAS Build:** Geração do instalador `.apk` na nuvem do Expo.
+* **EAS Update (OTA - Over-The-Air):** Envio de correções (patches) diretas para o aplicativo, atualizando o código JavaScript de forma invisível para o usuário.
 
-2. Start the app
+## 🔗 Entregáveis e Provas de Execução
 
-   ```bash
-   npx expo start
-   ```
+Abaixo estão os links gerados pelos servidores do Expo que comprovam a infraestrutura configurada neste projeto:
 
-In the output, you'll find options to open the app in a
+1.  **URL Interna (Build EAS):**
+    * Link para o artefato gerado (APK para testes internos): 
+    * [Acessar Build no Expo](https://expo.dev/accounts/italovasconcelos/projects/DevIa/builds/fd446ef9-3517-41e4-b4de-1b36e393f59e)
+2.  **Correção de Bug Visual (EAS Update / OTA):**
+    * Link do painel comprovando o envio do patch via ar corrigindo a cor do texto no modo escuro:
+    * [Acessar Update no Expo](https://expo.dev/accounts/italovasconcelos/projects/DevIa/updates/e7b55fd6-7edf-4ecd-b62a-c8b007c74754)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🏃 Como rodar localmente
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Caso deseje inspecionar o código e rodar no seu próprio ambiente de desenvolvimento:
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+1. Clone o repositório.
+2. Instale as dependências com `npm install` ou `npx expo install`.
+3. Inicie o servidor de desenvolvimento com `npx expo start`.
+4. Escaneie o QR Code com o aplicativo Expo Go no seu celular ou rode em um emulador Android/iOS.
